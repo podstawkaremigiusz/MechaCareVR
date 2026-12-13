@@ -1,0 +1,411 @@
+{
+	"_opis": "Komendy głosowe MechaCare. Klucz = identyfikator wysyłany do Unreala (nie zmieniać bez zmiany w C++), lista = frazy po polsku (można dopisywać). Gramatyka Vosk jest budowana z tych fraz, więc model słucha tylko tych słów.",
+	"priorytet": [
+		"stop_sesja",
+		"pomoc"
+	],
+	"komendy": {
+		"stop_sesja": [
+			"stop sesja",
+			"zakończ sesję",
+			"koniec sesji",
+			"zakończ wszystko"
+		],
+		"pomoc": [
+			"pomoc",
+			"pomocy",
+			"wezwij opiekuna",
+			"zawołaj opiekuna",
+			"opiekun",
+			"opiekunka"
+		],
+		"menu": [
+			"menu",
+			"wróć do menu",
+			"menu główne"
+		],
+		"wroc": [
+			"wróć",
+			"cofnij",
+			"powrót"
+		],
+		"ok": [
+			"ok",
+			"okej",
+			"tak",
+			"dobrze",
+			"wybierz",
+			"potwierdź",
+			"dziękuję",
+			"tak chętnie",
+			"zaczynamy",
+			"zaczynajmy",
+			"rozumiem",
+			"jasne"
+		],
+		"nie": [
+			"nie",
+			"nie teraz",
+			"anuluj"
+		],
+		"w_prawo": [
+			"w prawo",
+			"następna opcja"
+		],
+		"w_lewo": [
+			"w lewo",
+			"poprzednia opcja"
+		],
+		"ustaw_widok": [
+			"ustaw widok",
+			"wyśrodkuj",
+			"wyśrodkuj widok"
+		],
+		"glosniej": [
+			"głośniej",
+			"podgłośnij"
+		],
+		"ciszej": [
+			"ciszej",
+			"przycisz"
+		],
+		"wycieczka": [
+			"wycieczka",
+			"spacer",
+			"na spacer"
+		],
+		"rozmowa": [
+			"rozmowa",
+			"poczekalnia",
+			"porozmawiać",
+			"chcę porozmawiać"
+		],
+		"muzeum": [
+			"muzeum",
+			"obrazy"
+		],
+		"las": [
+			"las",
+			"wybierz las",
+			"do lasu",
+			"sosnowy las"
+		],
+		"park": [
+			"park",
+			"wybierz park",
+			"do parku"
+		],
+		"jezioro": [
+			"jezioro",
+			"nad jezioro",
+			"brzeg jeziora",
+			"wybierz jezioro"
+		],
+		"idz": [
+			"idź",
+			"idź naprzód",
+			"naprzód",
+			"do przodu",
+			"idziemy",
+			"idź prosto",
+			"idziemy prosto"
+		],
+		"stop": [
+			"stop",
+			"stój",
+			"zatrzymaj",
+			"zatrzymaj się"
+		],
+		"skrec_w_lewo": [
+			"skręć w lewo",
+			"obróć w lewo"
+		],
+		"skrec_w_prawo": [
+			"skręć w prawo",
+			"obróć w prawo"
+		],
+		"rozejrzyj_sie": [
+			"rozejrzyj się",
+			"rozglądaj się",
+			"pokaż dookoła"
+		],
+		"zawroc": [
+			"zawróć",
+			"obróć się"
+		],
+		"wolniej": [
+			"wolniej"
+		],
+		"szybciej": [
+			"szybciej"
+		],
+		"cofnij_sie": [
+			"cofnij się",
+			"do tyłu"
+		],
+		"pauza": [
+			"pauza",
+			"przerwa"
+		],
+		"dalej": [
+			"dalej",
+			"wznów",
+			"idziemy dalej",
+			"spaceruj dalej",
+			"kontynuuj"
+		],
+		"dzwiek": [
+			"dźwięk",
+			"dźwięk otoczenia",
+			"włącz dźwięk",
+			"wyłącz dźwięk"
+		],
+		"cwiczenie": [
+			"ćwiczenie",
+			"zagadka"
+		],
+		"czytaj_opis": [
+			"czytaj opis",
+			"opis",
+			"lektor",
+			"przeczytaj"
+		],
+		"przybliz": [
+			"przybliż",
+			"powiększ",
+			"bliżej"
+		],
+		"oddal": [
+			"oddal",
+			"pomniejsz"
+		],
+		"nastepny": [
+			"następny",
+			"następny obraz",
+			"kolejny"
+		],
+		"poprzedni": [
+			"poprzedni",
+			"poprzedni obraz",
+			"wcześniejszy"
+		],
+		"mikrofon": [
+			"mikrofon",
+			"włącz mikrofon",
+			"wyłącz mikrofon"
+		],
+		"zakoncz_rozmowe": [
+			"zakończ rozmowę",
+			"koniec rozmowy",
+			"do widzenia"
+		],
+		"podpowiedz": [
+			"podpowiedź",
+			"o czym porozmawiać"
+		],
+		"opcja_1": [
+			"pierwsza",
+			"pierwszy",
+			"pierwsza odpowiedź"
+		],
+		"opcja_2": [
+			"druga",
+			"drugi",
+			"druga odpowiedź"
+		],
+		"opcja_3": [
+			"trzecia",
+			"trzeci",
+			"trzecia odpowiedź"
+		],
+		"opcja_4": [
+			"czwarta",
+			"czwarty",
+			"czwarta odpowiedź"
+		],
+		"liczba_1": [
+			"jeden",
+			"jedna",
+			"jedno"
+		],
+		"liczba_2": [
+			"dwa",
+			"dwie"
+		],
+		"liczba_3": [
+			"trzy"
+		],
+		"liczba_4": [
+			"cztery"
+		],
+		"liczba_5": [
+			"pięć"
+		],
+		"liczba_6": [
+			"sześć"
+		],
+		"oddech": [
+			"oddech",
+			"ćwiczenie oddechowe",
+			"relaks",
+			"odpocznijmy",
+			"oddychanie"
+		],
+		"przewodnik": [
+			"przewodnik",
+			"zwiedzaj",
+			"zwiedzanie",
+			"oprowadź mnie",
+			"oprowadzanie"
+		],
+		"usiadz": [
+			"usiądź",
+			"usiądź na ławce",
+			"usiądźmy",
+			"usiądźmy na ławce",
+			"siadamy",
+			"odpocznij na ławce",
+			"ławka",
+			"do ławki",
+			"idź do ławki"
+		],
+		"wstan": [
+			"wstań",
+			"wstańmy",
+			"wstajemy",
+			"wstań z ławki"
+		],
+		"idz_w_lewo": [
+			"idź w lewo",
+			"idźmy w lewo",
+			"skręć i idź w lewo",
+			"w lewo i idź"
+		],
+		"idz_w_prawo": [
+			"idź w prawo",
+			"idźmy w prawo",
+			"skręć i idź w prawo",
+			"w prawo i idź"
+		],
+		"spojrz_w_lewo": [
+			"spójrz w lewo",
+			"patrz w lewo",
+			"popatrz w lewo",
+			"zobacz w lewo",
+			"spójrz lewo",
+			"patrz lewo",
+			"spójrz na lewo",
+			"popatrz na lewo",
+			"obróć głowę w lewo"
+		],
+		"spojrz_w_prawo": [
+			"spójrz w prawo",
+			"patrz w prawo",
+			"popatrz w prawo",
+			"zobacz w prawo",
+			"spójrz prawo",
+			"patrz prawo",
+			"spójrz na prawo",
+			"popatrz na prawo",
+			"obróć głowę w prawo"
+		],
+		"spojrz_w_gore": [
+			"spójrz w górę",
+			"patrz w górę",
+			"popatrz w górę",
+			"spójrz na niebo",
+			"pokaż niebo",
+			"spójrz górę",
+			"spójrz do góry",
+			"patrz do góry",
+			"spójrz w niebo"
+		],
+		"spojrz_w_dol": [
+			"spójrz w dół",
+			"patrz w dół",
+			"popatrz w dół",
+			"spójrz pod nogi",
+			"spójrz dół",
+			"spójrz na dół",
+			"patrz na dół",
+			"popatrz na dół"
+		],
+		"spojrz_za_siebie": [
+			"spójrz za siebie",
+			"obejrzyj się",
+			"popatrz za siebie",
+			"co jest za mną"
+		],
+		"patrz_prosto": [
+			"patrz prosto",
+			"spójrz prosto",
+			"patrz przed siebie",
+			"spójrz przed siebie",
+			"prosto",
+			"spójrz przed",
+			"patrz przed",
+			"prosto przed siebie",
+			"spójrz na wprost",
+			"patrz na wprost"
+		],
+		"ktora_godzina": [
+			"która godzina",
+			"która jest godzina",
+			"jaka jest godzina",
+			"ile jest czasu"
+		],
+		"gdzie_jestem": [
+			"gdzie jestem",
+			"gdzie jesteśmy",
+			"co to za miejsce"
+		],
+		"instrukcja": [
+			"instrukcja",
+			"jak sterować",
+			"ściąga",
+			"pokaż ściągę",
+			"co mogę powiedzieć",
+			"jak to działa",
+			"nie wiem co robić"
+		],
+		"na_sciezke": [
+			"wróć na ścieżkę",
+			"na ścieżkę",
+			"wróć na drogę",
+			"na drogę",
+			"zgubiłem się",
+			"zgubiłam się",
+			"gdzie jest ścieżka",
+			"resetuj",
+			"reset"
+		]
+	},
+	"_slowa_dodatkowe": "Słowa, które mają trafić do gramatyki, choć nie są komendami (np. odpowiedzi w ćwiczeniach z mechacare.json). Unreal sam dopasuje je do kafli.",
+	"slowa_dodatkowe": [
+		"brzoza",
+		"brzozę",
+		"brzozy",
+		"sosna",
+		"sosnę",
+		"sosny",
+		"dąb",
+		"dęby",
+		"dębu",
+		"bociany",
+		"bocian",
+		"kaczki",
+		"kaczka",
+		"wróble",
+		"wróbel",
+		"róże",
+		"róża",
+		"słoneczniki",
+		"słonecznik",
+		"tulipany",
+		"tulipan",
+		"król",
+		"rycerz",
+		"błazen",
+		"stańczyk"
+	]
+}

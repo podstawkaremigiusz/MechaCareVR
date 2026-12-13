@@ -1,0 +1,93 @@
+MECHACARE VR – interfejs dla seniorów (MechaCare Team 12.1)
+===========================================================
+
+URUCHOMIENIE
+0. Raz: 0b_Pobierz_obrazy.bat  (prawdziwe obrazy do muzeum, potrzebny internet)
+1. Dwuklik: 1_Kompiluj_i_otworz_edytor.bat
+   - pierwsza kompilacja trwa 1–5 minut, potem otworzy się edytor
+     (pierwsze otwarcie też chwilę trwa – kompilacja shaderów).
+   - jeśli pojawi się błąd, szczegóły są w liniach z "error" (pełny log: %LOCALAPPDATA%\UnrealBuildTool\Log.txt).
+2. W edytorze: zielony przycisk Play (test na ekranie)
+   albo strzałka obok Play -> VR Preview (test w goglach).
+3. Bez edytora: 2_Graj_na_ekranie.bat albo 3_Graj_w_goglach.bat.
+
+STEROWANIE (joystick / pad Xbox / klawiatura)
+- strzałki lub WASD / lewa gałka  – wybór kafla (gałkę trzeba chwilę przytrzymać)
+- Enter, spacja / przycisk A      – OK (w trakcie spaceru: menu pauzy)
+- Backspace / B                   – wróć
+- H / Y                           – wezwij opiekuna
+- R / Menu                        – ustaw widok na wprost (tryb leżący)
+- End / View                      – zakończ sesję
+- w trakcie spaceru: gałka/strzałka w przód = rusz (idzie sam), w tył = stop,
+  lewo-prawo = skręt; Q = spacer start/stop
+- V / LB na padzie                = włącz / wstrzymaj sterowanie głosem
+- Esc w edytorze                  – wyjście z gry
+
+SCENY TESTOWE
+Na pustej mapie gra sama buduje proste sceny: ogród (menu), las, park,
+jezioro, muzeum (3 obrazy, "Następny"/"Przybliż" płynnie podchodzi
+do obrazu) i poczekalnię (pokój z Panią Marią w fotelu).
+
+WIRTUALNY JOYSTICK (prawy dolny róg ekranu, test "jak w VR")
+- SPACER: IDŹ / STOP (albo Q) – marsz rusza i idzie sam
+- LEWO / PRAWO przytrzymane – skręt; w menu zmiana kafla
+- OK, WRÓĆ, GÓRA, DÓŁ, POMOC, WIDOK
+- WŁĄCZ GŁOS (albo V) – włącza/wstrzymuje sterowanie głosem
+- prawy przycisk myszy + ruch myszy – rozglądanie się jak głową w goglach
+
+NOWOŚCI
+- Ekran powitania z datą i godziną -> "ZACZYNAMY".
+- Ćwiczenie oddechowe: w spacerze OK -> "ODDECH" albo powiedz "oddech".
+- Panel opiekuna (lewy górny róg monitora, klawisz P): czas, ekran,
+  wezwania pomocy (miga na czerwono, przycisk "PRZYJĄŁEM, IDĘ"), +5 min,
+  ustaw widok, zakończ sesję.
+- W goglach: laser z kontrolera Questa, spust wybiera kafel.
+- Sceny żyją: ptaki, chmury, motyle, fontanna, łódka, dźwięki natury.
+
+STEROWANIE GŁOSEM
+1. Raz: 0_Przygotuj_glos.bat
+   (potrzebny Python 3.10+ z python.org z opcją "Add python.exe to PATH";
+    skrypt instaluje biblioteki i pobiera polski model mowy ~50 MB).
+2. W grze naciśnij V (albo "WŁĄCZ GŁOS" na wirtualnym joysticku).
+   Po kilku sekundach na dole pojawi się zielone "GŁOS: SŁUCHAM".
+   Kolejne V wstrzymuje / wznawia słuchanie.
+   (Można też ręcznie: 4_Glos_mikrofon.bat przed grą.)
+3. Test bez mikrofonu: 5_Glos_z_klawiatury.bat – wpisujesz komendy.
+Przykładowe komendy: "wybierz las", "idź", "stop", "skręć w lewo",
+"rozejrzyj się", "pauza", "menu", "muzeum", "czytaj opis", "następny",
+"rozmowa", "głośniej", "pomoc", "ustaw widok", "stop sesja".
+Pełna lista: Plugins\MechaCareUI\Glos\komendy_pl.json
+
+GDZIE CO JEST
+- Plugins\MechaCareUI\Config\MechaCare\mechacare.json
+     teksty, imię seniora, sceny (tu ścieżka mapy lasu kolegi),
+     eksponaty muzeum, pytania do ćwiczeń, klawisze, prędkości
+- Plugins\MechaCareUI\Source   – kod C++ interfejsu
+- Plugins\MechaCareUI\README.md – opis szczegółowy i łączenie z lasem
+- Saved\MechaCare\Sesje        – dziennik każdej sesji (JSON)
+
+Las kolegi podłącza się wpisując ścieżkę jego mapy w "sceny" -> "mapa"
+w mechacare.json (na jego mapie sceny testowe się nie budują).
+
+Folder _do_usuniecia zawiera tylko zip pluginu – można go skasować.
+
+MUZEUM
+- Kafelek PRZEWODNIK albo powiedz "przewodnik": lektor oprowadza po wszystkich obrazach.
+- "stop" / "wróć" przerywa zwiedzanie. Na końcu jest krótki quiz o obrazach.
+
+RUCH GŁOSEM (na spacerze)
+- "idź w lewo" / "idź w prawo", "spójrz w lewo/prawo/w górę/w dół", "obejrzyj się", "patrz prosto"
+- "usiądź na ławce" (najbliższa ławka), "wstań"
+- "która godzina", "gdzie jestem" - działają wszędzie
+
+INSTRUKCJA NA EKRANIE
+- Po "ZACZYNAMY" pokazuje się 3-stronicowa ściąga (joystick, przycisk, głos, spacer, pomoc).
+- Potem: kafelek "JAK STEROWAĆ?" w menu albo powiedz "instrukcja".
+
+STEROWANIE PADEM / KONTROLERAMI VR
+- Lewa gałka: idź (przód), stop (tył), skręt (boki).
+- Prawa gałka: rozglądanie się.
+- Zgubiony kierunek: powiedz "wróć na ścieżkę" (albo "reset") lub kafelek NA ŚCIEŻKĘ w menu spaceru.
+
+NATURALNY GŁOS LEKTORA
+- Uruchom jeszcze raz 0_Przygotuj_glos.bat - doinstaluje głos neuronowy (Piper).

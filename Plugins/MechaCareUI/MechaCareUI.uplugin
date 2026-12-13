@@ -1,0 +1,19 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1",
+	"FriendlyName": "MechaCare UI",
+	"Description": "Interfejs VR MechaCare 12.1: menu, wycieczka, poczekalnia, muzeum, cwiczenia; sterowanie glosem i jednym joystickiem; tryb dla osoby lezacej.",
+	"Category": "MechaCare",
+	"CreatedBy": "MechaCare Team 12.1",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "MechaCareUI",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

@@ -1,0 +1,11 @@
+Obrazy w tym folderze pochodzą z Wikimedia Commons i są w domenie publicznej
+(autorzy zmarli ponad 70 lat temu, wierne reprodukcje dzieł 2D).
+
+Józef Chełmoński – Bociany (1900), Muzeum Narodowe w Warszawie
+Jan Matejko – Stańczyk (1862), Muzeum Narodowe w Warszawie
+Olga Boznańska – Dziewczynka z chryzantemami (1894), Muzeum Narodowe w Krakowie
+Iwan Szyszkin – Poranek w lesie sosnowym (1889), Galeria Trietiakowska
+Vincent van Gogh – Słoneczniki (1888), National Gallery, Londyn
+Claude Monet – Staw z liliami wodnymi (1899), Philadelphia Museum of Art
+
+Pobieranie: 0b_Pobierz_obrazy.bat w folderze projektu.

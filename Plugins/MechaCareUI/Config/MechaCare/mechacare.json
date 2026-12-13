@@ -1,0 +1,768 @@
+{
+	"profil": {
+		"powitanie": "Dzień dobry, Pani Halino",
+		"pseudonim": "senior_01"
+	},
+	"ustawienia": {
+		"tryb_lezacy": true,
+		"idz_tam_gdzie_patrze": false,
+		"wysokosc_oczu_cm": 160,
+		"odleglosc_panelu_cm": 190,
+		"skala_panelu": 0.1,
+		"panel_obnizenie_cm": 5,
+		"rzad_obnizenie_cm": 18,
+		"pasek_obnizenie_cm": 30,
+		"pasek_podczas_spaceru": true,
+		"material_panelu": "",
+		"sceny_testowe": true,
+		"mapy_dla_scen_testowych": [
+			"Template_Default",
+			"Untitled"
+		],
+		"wirtualny_joystick": true,
+		"wirtualny_kontroler": true,
+		"przejscie_muzeum_s": 3,
+		"predkosc_cm_s": 60,
+		"predkosc_min_cm_s": 30,
+		"predkosc_max_cm_s": 110,
+		"zmiana_predkosci_cm_s": 20,
+		"obrot_st_s": 20,
+		"obrot_komenda_st": 45,
+		"martwa_strefa_joysticka": 0.45,
+		"przytrzymanie_s": 0.25,
+		"powtarzanie_s": 0.9,
+		"blokada_przycisku_s": 0.6,
+		"limit_sesji_min": 20,
+		"przedluzenie_min": 5,
+		"cwiczenie_po_min": 4,
+		"mapa_po_zakonczeniu": "",
+		"python": "",
+		"model_glosu": "vosk-model-small-pl-0.22",
+		"glos_przy_starcie": false,
+		"port_komend": 7777,
+		"port_lektora": 7778,
+		"lektor": true,
+		"lektor_komunikatow": true,
+		"czytaj_fokus": true,
+		"dzwieki_potwierdzen": true,
+		"glosnosc_dzwiekow": 0.6,
+		"glosnosc_startowa": 0.8,
+		"ekran_powitania": true,
+		"panel_opiekuna": true,
+		"dzwieki_natury": true,
+		"glosnosc_natury": 0.7,
+		"oddech_wdech_s": 4,
+		"oddech_zatrzymanie_s": 2,
+		"oddech_wydech_s": 6,
+		"oddech_powtorzenia": 5,
+		"obrot_idz_st": 90,
+		"spojrzenie_bok_st": 70,
+		"spojrzenie_pion_st": 35,
+		"spojrzenie_predkosc_st_s": 30,
+		"lawka_zasieg_cm": 2500,
+		"skala_tekstu": 1.25,
+		"instrukcja_na_starcie": true,
+		"karta_komend": true,
+		"obrot_widoku_st_s": 80,
+		"obrot_widoku_vr_st": 30,
+		"pochylenie_widoku_vr_st": 15
+	},
+	"klawisze": {
+		"ok": [
+			"Enter",
+			"SpaceBar",
+			"Gamepad_FaceButton_Bottom",
+			"OculusTouch_Right_A_Click",
+			"OculusTouch_Right_Trigger_Click",
+			"OculusTouch_Left_Trigger_Click"
+		],
+		"wroc": [
+			"BackSpace",
+			"Gamepad_FaceButton_Right",
+			"OculusTouch_Right_B_Click"
+		],
+		"pomoc": [
+			"H",
+			"Gamepad_FaceButton_Top",
+			"OculusTouch_Left_Y_Click"
+		],
+		"ustaw_widok": [
+			"R",
+			"Gamepad_Special_Right",
+			"OculusTouch_Left_Menu_Click"
+		],
+		"stop_sesja": [
+			"End",
+			"Gamepad_Special_Left"
+		],
+		"glos": [
+			"V",
+			"Gamepad_LeftShoulder",
+			"OculusTouch_Left_X_Click"
+		],
+		"spacer": [
+			"Q",
+			"Gamepad_RightShoulder",
+			"OculusTouch_Right_Grip_Click",
+			"OculusTouch_Left_Grip_Click"
+		],
+		"os_x": [
+			"Gamepad_LeftX",
+			"OculusTouch_Left_Thumbstick_X"
+		],
+		"os_y": [
+			"Gamepad_LeftY",
+			"OculusTouch_Left_Thumbstick_Y"
+		],
+		"lewo": [
+			"Left",
+			"A",
+			"Gamepad_DPad_Left"
+		],
+		"prawo": [
+			"Right",
+			"D",
+			"Gamepad_DPad_Right"
+		],
+		"gora": [
+			"Up",
+			"W",
+			"Gamepad_DPad_Up"
+		],
+		"dol": [
+			"Down",
+			"S",
+			"Gamepad_DPad_Down"
+		],
+		"panel_opiekuna": [
+			"P"
+		],
+		"reka_lewa": [
+			"OculusTouch_Left_Trigger_Click"
+		],
+		"reka_prawa": [
+			"OculusTouch_Right_Trigger_Click"
+		],
+		"widok_x": [
+			"Gamepad_RightX",
+			"OculusTouch_Right_Thumbstick_X"
+		],
+		"widok_y": [
+			"Gamepad_RightY",
+			"OculusTouch_Right_Thumbstick_Y"
+		]
+	},
+	"sceny": [
+		{
+			"id": "las",
+			"nazwa": "Sosnowy las",
+			"opis": "Spokojny wiatr",
+			"mapa": ""
+		},
+		{
+			"id": "park",
+			"nazwa": "Park",
+			"opis": "Ławki i alejki",
+			"mapa": ""
+		},
+		{
+			"id": "jezioro",
+			"nazwa": "Brzeg jeziora",
+			"opis": "Szum wody",
+			"mapa": ""
+		}
+	],
+	"poczekalnia": {
+		"rozmowca": "Pani Maria (pokój 14)",
+		"dostepnosc": "{rozmowca} jest dostępna",
+		"temat": "ogrodnictwo",
+		"podpowiedzi": [
+			"Jakie kwiaty rosły w Pani ogrodzie?",
+			"Co najchętniej Pani sadziła wiosną?",
+			"Jakie owoce zbierało się latem?"
+		]
+	},
+	"muzeum": {
+		"nazwa": "Galeria Mistrzów Malarstwa",
+		"eksponaty": [
+			{
+				"tytul": "Bociany",
+				"autor": "Józef Chełmoński",
+				"rok": "1900",
+				"plik": "Obrazy/chelmonski_bociany.jpg",
+				"opis": "Na skraju wiejskiego pola odpoczywają gospodarz i młodzi pastuszkowie. Wszyscy patrzą w niebo, na bociany przelatujące nisko nad łąką. Józef Chełmoński przez kilkanaście lat mieszkał w Paryżu, ale tęsknił za polską wsią. Wrócił do kraju, zamieszkał w Kuklówce pod Grodziskiem Mazowieckim i malował pola, ptaki oraz ludzi pracujących na roli. Ten obraz uchodzi za jeden z najbardziej polskich obrazów w historii naszego malarstwa. Można go zobaczyć w Muzeum Narodowym w Warszawie."
+			},
+			{
+				"tytul": "Stańczyk",
+				"autor": "Jan Matejko",
+				"rok": "1862",
+				"plik": "Obrazy/matejko_stanczyk.jpg",
+				"opis": "W sąsiedniej sali trwa wesoły bal na dworze królowej Bony. Tylko nadworny błazen Stańczyk siedzi samotnie w fotelu, zamyślony i smutny. Na stole leży list z wiadomością, że Polska utraciła Smoleńsk. Błazen, który zwykle bawił innych, jako jedyny rozumie powagę chwili. Jan Matejko namalował ten obraz, gdy miał zaledwie dwadzieścia cztery lata, i podobno nadał Stańczykowi własne rysy twarzy. Obraz wisi w Muzeum Narodowym w Warszawie."
+			},
+			{
+				"tytul": "Dziewczynka z chryzantemami",
+				"autor": "Olga Boznańska",
+				"rok": "1894",
+				"plik": "Obrazy/boznanska_dziewczynka.jpg",
+				"opis": "Na tym obrazie patrzy na nas poważna dziewczynka z rudymi włosami, trzymająca w dłoniach białe chryzantemy. Całość namalowana jest delikatnymi, srebrnoszarymi barwami, przez co obraz wydaje się cichy i tajemniczy. Olga Boznańska urodziła się w Krakowie, a większość życia spędziła w Paryżu. Była jedną z najwybitniejszych polskich malarek. Obraz powstał w Monachium i należy dziś do Muzeum Narodowego w Krakowie."
+			},
+			{
+				"tytul": "Poranek w lesie sosnowym",
+				"autor": "Iwan Szyszkin",
+				"rok": "1889",
+				"plik": "Obrazy/szyszkin_poranek.jpg",
+				"opis": "Jest wczesny ranek w gęstym sosnowym lesie. Przez mgłę przebijają się pierwsze promienie słońca, a na powalonym drzewie bawią się małe niedźwiadki pod okiem mamy niedźwiedzicy. Iwan Szyszkin był mistrzem malowania lasu i całe życie przyglądał się drzewom. Niedźwiedzie namalował jego przyjaciel, Konstanty Sawicki. Obraz stał się tak popularny, że jego fragment trafił nawet na opakowania znanych cukierków."
+			},
+			{
+				"tytul": "Słoneczniki",
+				"autor": "Vincent van Gogh",
+				"rok": "1888",
+				"plik": "Obrazy/vangogh_sloneczniki.jpg",
+				"opis": "W prostym glinianym wazonie stoi piętnaście słoneczników: jedne w pełnym rozkwicie, inne już przekwitające. Wszystko lśni odcieniami żółci, od jasnej cytrynowej po złoto i brąz. Vincent van Gogh namalował słoneczniki w słonecznym Arles na południu Francji, aby ozdobić pokój dla swojego przyjaciela, malarza Paula Gauguina. Słoneczniki były dla niego symbolem radości i przyjaźni."
+			},
+			{
+				"tytul": "Staw z liliami wodnymi",
+				"autor": "Claude Monet",
+				"rok": "1899",
+				"plik": "Obrazy/monet_lilie.jpg",
+				"opis": "Nad spokojnym stawem przerzucony jest zielony, łukowaty mostek w japońskim stylu. Na wodzie unoszą się lilie wodne, a wokół stawu rośnie gęsta zieleń. Claude Monet sam założył ten ogród w Giverny we Francji i przez ostatnie trzydzieści lat życia malował go setki razy. Najbardziej interesowało go to, jak światło zmienia kolory wody o różnych porach dnia."
+			}
+		]
+	},
+	"cwiczenia": [
+		{
+			"typ": "uwaga",
+			"pytanie": "Ile ptaków siedzi na gałęzi przed Panią?",
+			"odpowiedzi": [
+				"2",
+				"3",
+				"4"
+			],
+			"poprawna": 1,
+			"miejsce": "spacer"
+		},
+		{
+			"typ": "pamiec",
+			"pytanie": "Jakie drzewo minęła Pani jako pierwsze?",
+			"odpowiedzi": [
+				{
+					"tekst": "Brzozę",
+					"glos": [
+						"brzoza",
+						"brzozę",
+						"brzozy"
+					]
+				},
+				{
+					"tekst": "Sosnę",
+					"glos": [
+						"sosna",
+						"sosnę",
+						"sosny"
+					]
+				},
+				{
+					"tekst": "Dąb",
+					"glos": [
+						"dąb",
+						"dęby",
+						"dębu"
+					]
+				}
+			],
+			"poprawna": 1,
+			"miejsce": "spacer"
+		},
+		{
+			"typ": "pamiec",
+			"miejsce": "muzeum",
+			"pytanie": "Jakie ptaki namalował Józef Chełmoński?",
+			"odpowiedzi": [
+				{
+					"tekst": "Bociany",
+					"glos": [
+						"bociany",
+						"bocian"
+					]
+				},
+				{
+					"tekst": "Kaczki",
+					"glos": [
+						"kaczki",
+						"kaczka"
+					]
+				},
+				{
+					"tekst": "Wróble",
+					"glos": [
+						"wróble",
+						"wróbel"
+					]
+				}
+			],
+			"poprawna": 0
+		},
+		{
+			"typ": "pamiec",
+			"miejsce": "muzeum",
+			"pytanie": "Jakie kwiaty stoją w wazonie na obrazie Van Gogha?",
+			"odpowiedzi": [
+				{
+					"tekst": "Róże",
+					"glos": [
+						"róże",
+						"róża"
+					]
+				},
+				{
+					"tekst": "Słoneczniki",
+					"glos": [
+						"słoneczniki",
+						"słonecznik"
+					]
+				},
+				{
+					"tekst": "Tulipany",
+					"glos": [
+						"tulipany",
+						"tulipan"
+					]
+				}
+			],
+			"poprawna": 1
+		},
+		{
+			"typ": "pamiec",
+			"miejsce": "muzeum",
+			"pytanie": "Kto siedzi smutny na obrazie Jana Matejki?",
+			"odpowiedzi": [
+				{
+					"tekst": "Król",
+					"glos": [
+						"król"
+					]
+				},
+				{
+					"tekst": "Rycerz",
+					"glos": [
+						"rycerz"
+					]
+				},
+				{
+					"tekst": "Błazen Stańczyk",
+					"glos": [
+						"błazen",
+						"stańczyk"
+					]
+				}
+			],
+			"poprawna": 2
+		}
+	],
+	"teksty": {
+		"ui": {
+			"zaznaczone": "ZAZNACZONE · NACIŚNIJ OK",
+			"glos_aktywny": "GŁOS: SŁUCHAM",
+			"glos_wstrzymany": "GŁOS: WSTRZYMANY · V",
+			"glos_start": "GŁOS: URUCHAMIAM…",
+			"glos_wylaczony": "GŁOS: WYŁĄCZONY · V = WŁĄCZ",
+			"glos_polaczony": "Sterowanie głosem jest gotowe – proszę mówić",
+			"glos_rozlaczony": "Sterowanie głosem nie działa. Proszę używać joysticka.",
+			"glos_uruchamiam": "Uruchamiam sterowanie głosem… (kilka sekund)",
+			"glos_wlaczony": "Sterowanie głosem włączone – proszę mówić",
+			"glos_wstrzymany_toast": "Sterowanie głosem wstrzymane",
+			"glos_brak_modelu": "Brak modelu mowy – uruchom 0_Przygotuj_glos.bat",
+			"glos_brak_pythona": "Nie znaleziono Pythona – uruchom 0_Przygotuj_glos.bat",
+			"glos_brak_portu": "Port 7777 jest zajęty – zamknij drugą kopię gry",
+			"glos_nie_odpowiada": "Usługa głosowa nie odpowiada – uruchom 0_Przygotuj_glos.bat",
+			"glos_blad": "Głos: {tekst}",
+			"rozpoznano": "„{tekst}”",
+			"nie_rozumiem": "Nie zrozumiałam. Proszę powtórzyć albo użyć joysticka.",
+			"widok_ustawiony": "Widok ustawiony na wprost",
+			"godzina": "GODZINA {czas}",
+			"sesja": "SESJA: {min} / {limit} MIN",
+			"kat_lozka": "KĄT ŁÓŻKA ≈ {kat}°",
+			"pauza": "PAUZA",
+			"separator": " · ",
+			"bez_limitu": "Bez limitu czasu",
+			"podpowiedz_ok": "Powiedz „dobrze” lub naciśnij przycisk"
+		},
+		"menu": {
+			"wycieczka": "WYCIECZKA",
+			"wycieczka_opis": "Las, park albo jezioro",
+			"rozmowa": "ROZMOWA W POCZEKALNI",
+			"muzeum": "MUZEUM",
+			"muzeum_opis": "Obrazy wielkich malarzy",
+			"pomoc": "WEZWIJ OPIEKUNA",
+			"pomoc_opis": "Natychmiastowa pomoc",
+			"podpowiedz": "Joystick – wybór · Przycisk – zatwierdź · Powiedz np. „muzeum” albo „instrukcja”",
+			"relaks": "RELAKS",
+			"relaks_opis": "Spokojne oddychanie",
+			"instrukcja": "JAK STEROWAĆ?",
+			"instrukcja_opis": "Krótka ściąga"
+		},
+		"sceny": {
+			"naglowek": "Wycieczka · gdzie idziemy?",
+			"wroc": "WRÓĆ",
+			"wroc_opis": "Do menu",
+			"podpowiedz": "Powiedz: „Las”, „Park” albo „Jezioro”"
+		},
+		"wycieczka": {
+			"naglowek": "{nazwa} · {opis}",
+			"podpowiedz": "Lewa gałka: idź i skręcaj · Prawa gałka: rozglądaj się · Przycisk: menu",
+			"dalej": "SPACERUJ DALEJ",
+			"dalej_opis": "Powrót do spaceru",
+			"dzwiek": "DŹWIĘK OTOCZENIA",
+			"dzwiek_wl": "WŁĄCZONY",
+			"dzwiek_wyl": "WYŁĄCZONY",
+			"dzwiek_toast_wl": "Dźwięki lasu włączone",
+			"dzwiek_toast_wyl": "Dźwięki lasu wyłączone",
+			"menu": "WRÓĆ DO MENU",
+			"pomoc": "POMOC",
+			"menu_podpowiedz": "Powiedz: „Dalej”, „Oddech”, „Dźwięk”, „Menu” lub „Pomoc”",
+			"oddech": "ODDECH",
+			"na_sciezke": "NA ŚCIEŻKĘ"
+		},
+		"ruch": {
+			"idz": "Idziemy naprzód. Powiedz „stop”, aby się zatrzymać.",
+			"cofnij": "Cofamy się powoli",
+			"stop": "Zatrzymano",
+			"lewo": "Skręcam w lewo",
+			"prawo": "Skręcam w prawo",
+			"zawroc": "Zawracam powoli",
+			"rozejrzyj": "Rozglądam się powoli dookoła",
+			"wolniej": "Idziemy wolniej",
+			"szybciej": "Idziemy trochę szybciej",
+			"przeszkoda": "Dalej nie da się przejść. Proszę skręcić.",
+			"spacer_start": "Spacer – idziemy naprzód. Proszę skręcać w lewo albo w prawo.",
+			"tylko_w_wycieczce": "Spacer działa w trybie wycieczki",
+			"idz_lewo": "Skręcamy w lewo i idziemy dalej",
+			"idz_prawo": "Skręcamy w prawo i idziemy dalej",
+			"spojrz_lewo": "Patrzymy w lewo. Powiedz „patrz prosto”, aby wrócić.",
+			"spojrz_prawo": "Patrzymy w prawo. Powiedz „patrz prosto”, aby wrócić.",
+			"spojrz_gora": "Patrzymy w górę, na niebo",
+			"spojrz_dol": "Patrzymy w dół, pod nogi",
+			"spojrz_za": "Oglądamy się za siebie",
+			"patrz_prosto": "Patrzymy prosto przed siebie",
+			"siadamy": "Siadamy na ławce. Powiedz „wstań”, aby wstać.",
+			"wstajemy": "Wstajemy. Powiedz „idź”, aby ruszyć.",
+			"juz_siedzimy": "Już siedzimy na ławce. Powiedz „wstań”, aby wstać.",
+			"juz_stoimy": "Już stoimy. Powiedz „idź”, aby ruszyć.",
+			"brak_lawki": "W pobliżu nie ma ławki. Pospacerujmy jeszcze trochę.",
+			"tylko_w_swiecie": "To polecenie działa na spacerze i w muzeum",
+			"godzina": "Jest godzina {czas}",
+			"gdzie": "Jesteśmy tutaj: {miejsce}",
+			"na_sciezke": "Wracamy na ścieżkę i patrzymy prosto"
+		},
+		"cwiczenie": {
+			"propozycja_tytul": "Krótkie ćwiczenie?",
+			"propozycja_tresc": "Mam łatwą zagadkę o tym, co widać dookoła. Nie ma pośpiechu.",
+			"propozycja_podpowiedz": "Powiedz „tak” albo „nie teraz”",
+			"tak": "TAK, CHĘTNIE",
+			"nie": "NIE TERAZ",
+			"naglowek_uwaga": "ĆWICZENIE UWAGI",
+			"naglowek_pamiec": "ĆWICZENIE PAMIĘCI",
+			"tresc": "Proszę spokojnie się zastanowić.",
+			"podpowiedz": "Proszę powiedzieć odpowiedź albo wybrać ją joystickiem",
+			"brawo": "Brawo! To dobra odpowiedź.",
+			"brawo_tresc": "Świetna uwaga i pamięć.",
+			"prawie": "Dziękuję za odpowiedź!",
+			"prawie_tresc": "Prawidłowa odpowiedź to: {odpowiedz}. Dobrze, że Pani spróbowała.",
+			"wroc_spacer": "WRÓĆ DO SPACERU",
+			"dalej": "DALEJ",
+			"brak": "Brak ćwiczeń w pliku mechacare.json"
+		},
+		"poczekalnia": {
+			"naglowek": "Rozmowa: {rozmowca}",
+			"temat": "WSPÓLNY TEMAT: {temat}",
+			"awatar": "{rozmowca}\n\n(tu pojawi się awatar rozmówcy)",
+			"podpis": "Wspólne tematy od AI",
+			"mikrofon_wl": "MIKROFON WŁĄCZONY",
+			"mikrofon_wyl": "MIKROFON WYŁĄCZONY",
+			"mikrofon_opis_wl": "Rozmówczyni Panią słyszy",
+			"mikrofon_opis_wyl": "Powiedz „mikrofon”, aby włączyć",
+			"ciszej": "CISZEJ",
+			"glosniej": "GŁOŚNIEJ",
+			"zakoncz": "ZAKOŃCZ ROZMOWĘ",
+			"podpowiedz": "Podpowiedź rozmowy: „{pytanie}”",
+			"glosnosc": "GŁOŚNOŚĆ {proc}%",
+			"zakonczona": "Rozmowa zakończona"
+		},
+		"muzeum": {
+			"status": "EKSPONAT {nr} Z {ile}",
+			"tryb_lezacy": "TRYB LEŻĄCY",
+			"lektor": "LEKTOR: SŁUCHAJ OPISU",
+			"lektor_opis": "POWOLNE TEMPO",
+			"lektor_krotko": "SŁUCHAJ OPISU",
+			"przybliz": "PRZYBLIŻ",
+			"oddal": "ODDAL",
+			"nastepny": "NASTĘPNY",
+			"menu": "MENU",
+			"pomoc": "POMOC",
+			"napisy": "NAPISY: WŁĄCZONE",
+			"brak_obrazu": "(obraz pojawi się po uruchomieniu 0b_Pobierz_obrazy.bat)",
+			"brak_eksponatow": "Brak eksponatów w pliku mechacare.json",
+			"podpowiedz": "Powiedz: „Przewodnik”, „Czytaj opis”, „Przybliż” lub „Następny”",
+			"podpowiedz_zoom": "Powiedz: „Oddal”, „Czytaj opis” lub „Następny”",
+			"przewodnik": "PRZEWODNIK",
+			"przewodnik_stop": "ZATRZYMAJ PRZEWODNIKA",
+			"przewodnik_start": "Zwiedzanie z przewodnikiem – proszę patrzeć i słuchać",
+			"przewodnik_koniec": "To już wszystkie obrazy. Dziękuję za wspólne zwiedzanie!",
+			"lektor_wstep": "{tytul}. {autor}, rok {rok}.",
+			"naglowek_obraz": "{tytul} – {autor}, {rok}"
+		},
+		"pomoc": {
+			"tytul": "Opiekun został powiadomiony",
+			"tresc": "Proszę spokojnie poczekać – ktoś zaraz przyjdzie. Może Pani dalej odpoczywać.",
+			"wroc": "WRÓĆ",
+			"podpowiedz": "Powiedz „wróć” lub naciśnij przycisk",
+			"opiekun_idzie": "Opiekun już idzie. Proszę spokojnie poczekać."
+		},
+		"przerwa": {
+			"tytul": "Minęło już {min} minut",
+			"tresc": "Czas na krótką przerwę dla oczu. Czy kończymy na dziś?",
+			"zakoncz": "TAK, KOŃCZYMY",
+			"jeszcze": "JESZCZE {min} MINUT",
+			"podpowiedz": "Powiedz „tak” albo „dalej”"
+		},
+		"koniec": {
+			"tytul": "Sesja zakończona",
+			"tresc": "Dziękujemy za wspólny czas. Opiekun zaraz pomoże zdjąć gogle.",
+			"podpowiedz": "Opiekun: przycisk OK (po 5 s) rozpoczyna nową sesję"
+		},
+		"pad": {
+			"tytul": "WIRTUALNY JOYSTICK (test)",
+			"glos": "GŁOS (V)",
+			"glos_wlacz": "WŁĄCZ GŁOS (V)",
+			"glos_start": "URUCHAMIAM…",
+			"glos_pauza": "WSTRZYMAJ GŁOS (V)",
+			"glos_wznow": "WZNÓW GŁOS (V)",
+			"widok": "WIDOK (R)",
+			"pomoc": "POMOC (H)",
+			"gora": "GÓRA",
+			"dol": "DÓŁ",
+			"lewo": "LEWO",
+			"prawo": "PRAWO",
+			"ok": "OK",
+			"spacer_idz": "SPACER: IDŹ (Q)",
+			"spacer_stop": "SPACER: STOP (Q)",
+			"wroc": "WRÓĆ",
+			"mysz": "Prawy przycisk myszy + ruch = rozglądanie się"
+		},
+		"lektor": {
+			"menu": "Menu główne. Wycieczka, rozmowa, muzeum albo pomoc.",
+			"wybor_sceny": "Gdzie idziemy? Las, park albo jezioro.",
+			"wycieczka": "{nazwa}. Proszę powiedzieć: idź, albo użyć joysticka.",
+			"wycieczka_menu": "Pauza. Spacer, dźwięk, menu albo pomoc.",
+			"poczekalnia": "Rozmowa z: {rozmowca}.",
+			"muzeum": "Galeria mistrzów malarstwa. Proszę powiedzieć: przewodnik, a oprowadzę po wszystkich obrazach.",
+			"oddech": "Ćwiczenie oddechowe. Proszę oddychać razem z kołem."
+		},
+		"powitanie": {
+			"tytul": "{powitanie}!",
+			"tresc": "Dziś jest {dzien}, {data}. Jest godzina {czas}.\nMożemy pójść na spacer, porozmawiać albo obejrzeć obrazy.",
+			"start": "ZACZYNAMY",
+			"podpowiedz": "Powiedz „zaczynamy” lub naciśnij przycisk"
+		},
+		"kalendarz": {
+			"dni": [
+				"poniedziałek",
+				"wtorek",
+				"środa",
+				"czwartek",
+				"piątek",
+				"sobota",
+				"niedziela"
+			],
+			"miesiace": [
+				"stycznia",
+				"lutego",
+				"marca",
+				"kwietnia",
+				"maja",
+				"czerwca",
+				"lipca",
+				"sierpnia",
+				"września",
+				"października",
+				"listopada",
+				"grudnia"
+			]
+		},
+		"oddech": {
+			"naglowek": "RELAKS",
+			"tytul": "Spokojny oddech",
+			"zakoncz": "ZAKOŃCZ",
+			"podpowiedz": "Proszę oddychać razem z kołem · „Wróć” kończy ćwiczenie",
+			"przygotuj": "PRZYGOTUJ SIĘ",
+			"wdech": "WDECH",
+			"zatrzymaj": "ZATRZYMAJ",
+			"wydech": "WYDECH",
+			"licznik": "Oddech {nr} z {ile}",
+			"brawo": "Pięknie!",
+			"brawo_tresc": "Kilka spokojnych oddechów pomaga się odprężyć. Możemy wracać."
+		},
+		"opiekun": {
+			"tytul": "PANEL OPIEKUNA",
+			"ukryj": "P – ukryj / pokaż",
+			"senior": "Senior: {pseudonim}",
+			"czas": "Sesja: {czas} / {limit} min",
+			"sesja_zakonczona": "Sesja zakończona",
+			"ekran": "Ekran: {ekran} · {miejsce}",
+			"glos_slucha": "Głos: słucha",
+			"glos_wstrzymany": "Głos: wstrzymany",
+			"glos_start": "Głos: uruchamianie…",
+			"glos_wylaczony": "Głos: wyłączony",
+			"liczniki": "Komendy: głos {glos}, joystick {joystick} · Ćwiczenia: {cwiczenia} ({dobrze} dobrze)",
+			"wezwanie": "WEZWANIE POMOCY – {czas}",
+			"przyjalem": "PRZYJĄŁEM, IDĘ",
+			"plus5": "+5 MIN",
+			"widok": "USTAW WIDOK",
+			"zakoncz": "ZAKOŃCZ SESJĘ",
+			"zdarzenia_tytul": "Ostatnie zdarzenia",
+			"przedluzono": "Opiekun przedłużył sesję o 5 minut",
+			"ekrany": {
+				"menu": "Menu główne",
+				"wybor_sceny": "Wybór miejsca",
+				"wycieczka": "Spacer",
+				"wycieczka_menu": "Spacer – pauza",
+				"cwiczenie_propozycja": "Propozycja ćwiczenia",
+				"cwiczenie": "Ćwiczenie",
+				"cwiczenie_wynik": "Wynik ćwiczenia",
+				"poczekalnia": "Poczekalnia (rozmowa)",
+				"muzeum": "Muzeum",
+				"pomoc": "WEZWANIE POMOCY",
+				"przerwa": "Przypomnienie o przerwie",
+				"koniec": "Sesja zakończona",
+				"powitanie": "Powitanie",
+				"oddech": "Ćwiczenie oddechowe",
+				"oddech_koniec": "Koniec ćwiczenia oddechowego",
+				"instrukcja": "Instrukcja"
+			},
+			"miejsca": {
+				"start": "Ogród",
+				"las": "Las",
+				"park": "Park",
+				"jezioro": "Jezioro",
+				"muzeum": "Muzeum",
+				"poczekalnia": "Poczekalnia"
+			},
+			"zdarzenia": {
+				"start": "Start sesji",
+				"ekran": "Ekran",
+				"scena": "Wybrano scenę",
+				"scena_testowa": "Scena",
+				"wezwanie_opiekuna": "WEZWANIE POMOCY",
+				"opiekun_potwierdzil": "Opiekun potwierdził wezwanie",
+				"kalibracja_widoku": "Ustawiono widok, kąt",
+				"koniec": "Koniec sesji",
+				"przedluzenie": "Przedłużono sesję, min",
+				"mikrofon": "Mikrofon",
+				"poczekalnia": "Rozmowa z",
+				"koniec_rozmowy": "Koniec rozmowy z",
+				"lektor": "Lektor",
+				"glos": "Sterowanie głosem",
+				"oddech": "Ćwiczenie oddechowe",
+				"cwiczenie": "Ćwiczenie",
+				"przewodnik": "Przewodnik w muzeum"
+			}
+		},
+		"instrukcja": {
+			"naglowek": "INSTRUKCJA",
+			"strona": "Strona {nr} z {z}",
+			"wstecz": "WSTECZ",
+			"dalej": "DALEJ",
+			"rozumiem": "ROZUMIEM",
+			"podpowiedz": "Powiedz „dalej” albo naciśnij przycisk",
+			"podpowiedz_koniec": "Powiedz „rozumiem” albo naciśnij przycisk"
+		},
+		"karta_komend": {
+			"tytul": "MOŻESZ POWIEDZIEĆ:",
+			"spacer": [
+				"„idź” / „stop”",
+				"„idź w lewo” / „w prawo”",
+				"„spójrz w lewo” / „w prawo”",
+				"„spójrz w górę”",
+				"„patrz prosto”",
+				"„wróć na ścieżkę”",
+				"„usiądź na ławce” / „wstań”",
+				"„pauza” – menu spaceru",
+				"„pomoc” – opiekun"
+			],
+			"muzeum": [
+				"„przewodnik”",
+				"„czytaj opis”",
+				"„następny” / „poprzedni”",
+				"„przybliż” / „oddal”",
+				"„spójrz w lewo” / „w prawo”",
+				"„usiądź na ławce”",
+				"„menu”",
+				"„pomoc” – opiekun"
+			]
+		}
+	},
+	"instrukcja": {
+		"strony": [
+			{
+				"tytul": "Jak sterować?",
+				"karty": [
+					{
+						"ikona": "joystick",
+						"tytul": "JOYSTICK",
+						"tekst": "Przechyl w bok –\nnastępny kafelek."
+					},
+					{
+						"ikona": "przycisk",
+						"tytul": "DUŻY PRZYCISK",
+						"tekst": "Naciśnij –\nwybierz kafelek."
+					},
+					{
+						"ikona": "mikrofon",
+						"tytul": "GŁOS",
+						"tekst": "Powiedz np.\n„muzeum” albo „wróć”."
+					}
+				]
+			},
+			{
+				"tytul": "Na spacerze",
+				"karty": [
+					{
+						"ikona": "spacer",
+						"tytul": "CHODZENIE",
+						"tekst": "Lewa gałka do przodu – idź,\ndo tyłu – stop.\nPowiedz „idź” lub „stop”."
+					},
+					{
+						"ikona": "oko",
+						"tytul": "ROZGLĄDANIE",
+						"tekst": "Prawa gałka.\nPowiedz „spójrz w lewo”\nalbo „patrz prosto”."
+					},
+					{
+						"ikona": "sciezka",
+						"tytul": "ZGUBIONY KIERUNEK",
+						"tekst": "Powiedz\n„wróć na ścieżkę”."
+					}
+				]
+			},
+			{
+				"tytul": "Zawsze można",
+				"karty": [
+					{
+						"ikona": "pomoc",
+						"tytul": "POMOC",
+						"tekst": "Powiedz „pomoc” –\nprzyjdzie opiekun."
+					},
+					{
+						"ikona": "lawka",
+						"tytul": "ODPOCZYNEK",
+						"tekst": "„Usiądź na ławce”,\n„wstań”, „oddech”."
+					},
+					{
+						"ikona": "instrukcja",
+						"tytul": "TA ŚCIĄGA",
+						"tekst": "Powiedz „instrukcja”."
+					}
+				]
+			}
+		]
+	}
+}
