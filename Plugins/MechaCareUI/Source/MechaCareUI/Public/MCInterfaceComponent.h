@@ -59,6 +59,12 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "MechaCare")
 	void StartBreathing();
 	void ToggleWalk();
+
+	/** Przycisk "ławka" na padzie/kontrolerze: usiądź na najbliższej ławce albo wstań. */
+	void ToggleBench();
+
+	/** Przycisk "patrz prosto" (wciśnięcie prawej gałki): wzrok na wprost. */
+	void LookStraight();
 	void HandleVoiceToggle();
 
 	/** True, gdy joystick ma sterować ruchem w scenie (spacer bez otwartego menu). */

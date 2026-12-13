@@ -150,6 +150,16 @@
 		"widok_y": [
 			"Gamepad_RightY",
 			"OculusTouch_Right_Thumbstick_Y"
+		],
+		"lawka": [
+			"B",
+			"Gamepad_FaceButton_Left",
+			"OculusTouch_Left_Thumbstick_Click"
+		],
+		"patrz_prosto": [
+			"F",
+			"Gamepad_RightThumbstick",
+			"OculusTouch_Right_Thumbstick_Click"
 		]
 	},
 	"sceny": [
@@ -421,7 +431,9 @@
 			"pomoc": "POMOC",
 			"menu_podpowiedz": "Powiedz: „Dalej”, „Oddech”, „Dźwięk”, „Menu” lub „Pomoc”",
 			"oddech": "ODDECH",
-			"na_sciezke": "NA ŚCIEŻKĘ"
+			"na_sciezke": "NA ŚCIEŻKĘ",
+			"usiadz": "USIĄDŹ",
+			"wstan": "WSTAŃ"
 		},
 		"ruch": {
 			"idz": "Idziemy naprzód. Powiedz „stop”, aby się zatrzymać.",
@@ -734,7 +746,7 @@
 					{
 						"ikona": "oko",
 						"tytul": "ROZGLĄDANIE",
-						"tekst": "Prawa gałka.\nPowiedz „spójrz w lewo”\nalbo „patrz prosto”."
+						"tekst": "Prawa gałka, wciśnięcie –\npatrz prosto. Powiedz\n„spójrz w lewo”."
 					},
 					{
 						"ikona": "sciezka",
@@ -754,7 +766,7 @@
 					{
 						"ikona": "lawka",
 						"tytul": "ODPOCZYNEK",
-						"tekst": "„Usiądź na ławce”,\n„wstań”, „oddech”."
+						"tekst": "„Usiądź na ławce”, „wstań”.\nPad: przycisk X."
 					},
 					{
 						"ikona": "instrukcja",

@@ -432,6 +432,9 @@ FMCScreenDef UMCInterfaceComponent::BuildDef(FName Id) const
 		const bool bAmbient = Session ? Session->bAmbientOn : true;
 		D.Tiles.Add(MakeTileDef(TEXT("t_dalej"), MCText(TEXT("wycieczka.dalej")), FText::GetEmpty(), EMCTileStyle::Normal, { MCCmd::Dalej }));
 		D.Tiles.Add(MakeTileDef(TEXT("t_na_sciezke"), MCText(TEXT("wycieczka.na_sciezke")), FText::GetEmpty(), EMCTileStyle::Normal, { MCCmd::NaSciezke }));
+		const bool bSeated = OwnerCharacter && OwnerCharacter->IsSeated();
+		D.Tiles.Add(MakeTileDef(TEXT("t_lawka"), MCText(bSeated ? TEXT("wycieczka.wstan") : TEXT("wycieczka.usiadz")), FText::GetEmpty(), EMCTileStyle::Normal,
+			{ bSeated ? MCCmd::Wstan : MCCmd::Usiadz }));
 		D.Tiles.Add(MakeTileDef(TEXT("t_oddech"), MCText(TEXT("wycieczka.oddech")), FText::GetEmpty(), EMCTileStyle::Normal, { MCCmd::Oddech }));
 		D.Tiles.Add(MakeTileDef(TEXT("t_dzwiek"), MCText(TEXT("wycieczka.dzwiek")), MCText(bAmbient ? TEXT("wycieczka.dzwiek_wl") : TEXT("wycieczka.dzwiek_wyl")),
 			bAmbient ? EMCTileStyle::Primary : EMCTileStyle::Normal, { MCCmd::Dzwiek }));
@@ -726,6 +729,7 @@ FName UMCInterfaceComponent::IconForTile(const FString& TileId)
 		{ TEXT("t_przewodnik"), FName(TEXT("spacer")) },
 		{ TEXT("t_instrukcja"), FName(TEXT("instrukcja")) },
 		{ TEXT("t_na_sciezke"), FName(TEXT("sciezka")) },
+		{ TEXT("t_lawka"), FName(TEXT("lawka")) },
 		{ TEXT("t_guide_wstecz"), FName(TEXT("wroc")) },
 		{ TEXT("t_guide_dalej"), FName(TEXT("nastepny")) },
 		{ TEXT("t_guide_ok"), FName(TEXT("tak")) },
@@ -1294,6 +1298,18 @@ void UMCInterfaceComponent::HandleVoice(FName Command, const FString& Text)
 	else                                                        { NotUnderstood(); }
 }
 
+void UMCInterfaceComponent::ToggleBench()
+{
+	const bool bSeated = OwnerCharacter && OwnerCharacter->IsSeated();
+	HandleBodyCommand(bSeated ? MCCmd::Wstan : MCCmd::Usiadz, FString());
+	Refresh();
+}
+
+void UMCInterfaceComponent::LookStraight()
+{
+	HandleBodyCommand(MCCmd::PatrzProsto, FString());
+}
+
 void UMCInterfaceComponent::BackToPath()
 {
 	if (!OwnerCharacter)
@@ -1718,6 +1734,11 @@ void UMCInterfaceComponent::ActivateTile(const FMCTileDef& Tile)
 	else if (Id == TEXT("t_instrukcja"))
 	{
 		OpenGuide();
+	}
+	else if (Id == TEXT("t_lawka"))
+	{
+		GoTo(MCScr::Trip);
+		ToggleBench();
 	}
 	else if (Id == TEXT("t_na_sciezke"))
 	{

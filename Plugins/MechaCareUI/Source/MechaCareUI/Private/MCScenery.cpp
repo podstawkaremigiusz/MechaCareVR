@@ -881,7 +881,8 @@ FMCSpot AMCScenery::BuildLake()
 		}
 		for (int32 ShoreIdx = Shore.Num() - 2; ShoreIdx > 0; --ShoreIdx)
 		{
-			Shore.Add(Shore[ShoreIdx]);
+			const FVector BackPoint = Shore[ShoreIdx]; // kopia: Add może przenieść tablicę w pamięci
+			Shore.Add(BackPoint);
 		}
 		// Ścieżka: od miejsca startu do brzegu i dalej brzegiem.
 		AddPath(FVector(-300.f, 0.f, 0.f), Shore[2]);

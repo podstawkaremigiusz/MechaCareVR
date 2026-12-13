@@ -166,7 +166,7 @@ private:
 	TArray<FKey> KeysOk, KeysBack, KeysHelp, KeysCalibrate, KeysStop, KeysVoice, KeysWalk, KeysCaregiver;
 	TArray<FKey> KeysLeftHand, KeysRightHand;
 	TArray<FKey> KeysAxisX, KeysAxisY, KeysLeft, KeysRight, KeysUp, KeysDown;
-	TArray<FKey> KeysViewX, KeysViewY;
+	TArray<FKey> KeysViewX, KeysViewY, KeysBench, KeysLookReset;
 	void UpdateStickLook(float DeltaSeconds);
 	void PlaceCommandsCard();
 	void FollowCommandsCard(float DeltaSeconds, bool bSnap);

@@ -162,6 +162,8 @@ void AMCCharacter::LoadSettings()
 	KeysAxisY     = LoadKeys(TEXT("os_y"));
 	KeysViewX     = LoadKeys(TEXT("widok_x"));
 	KeysViewY     = LoadKeys(TEXT("widok_y"));
+	KeysBench     = LoadKeys(TEXT("lawka"));
+	KeysLookReset = LoadKeys(TEXT("patrz_prosto"));
 	KeysLeft      = LoadKeys(TEXT("lewo"));
 	KeysRight     = LoadKeys(TEXT("prawo"));
 	KeysUp        = LoadKeys(TEXT("gora"));
@@ -741,6 +743,8 @@ void AMCCharacter::PollInput(float DeltaSeconds)
 	if (AnyJustPressed(KeysBack))      { Count(); UILogic->HandleBack(); }
 	if (AnyJustPressed(KeysVoice))     { Count(); UILogic->HandleVoiceToggle(); }
 	if (AnyJustPressed(KeysWalk))      { Count(); UILogic->ToggleWalk(); }
+	if (AnyJustPressed(KeysBench))     { Count(); UILogic->ToggleBench(); }
+	if (AnyJustPressed(KeysLookReset)) { Count(); UILogic->LookStraight(); }
 	if (AnyJustPressed(KeysOk))
 	{
 		// Drżenie rąk często daje podwójne naciśnięcie: drugie w krótkim czasie ignorujemy.
